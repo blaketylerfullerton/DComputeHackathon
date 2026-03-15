@@ -1,0 +1,63 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+.virtualenv/
+.env/
+
+# Python packages / dependencies
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+MANIFEST
+
+# Package managers
+node_modules/
+jspm_packages/
+bower_components/
+vendor/
+
+# Lock files (optional — remove if you want to track these)
+# package-lock.json
+# yarn.lock
+# Pipfile.lock
+# poetry.lock
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment variable files
+.env
+.env.local
+.env.*.local
+*.env
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
